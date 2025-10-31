@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-areas:
+    "a b c d"
+    "a e f f"
+    "g e h f"
+    "g i i f";
+  grid-gap: 10px;
+  width: 95vw;
+  height: 95vh;
+}
+
+.box {
+  background-color: #222;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box img,
+.box video,
+.box iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: none;
+}
+
+/* Asignación de áreas */
+.box1 { grid-area: a; }
+.box2 { grid-area: b; }
+.box3 { grid-area: c; }
+.box4 { grid-area: d; }
+.box5 { grid-area: e; }
+.box6 { grid-area: f; }
+.box7 { grid-area: g; }
+.box8 { grid-area: h; }
+.box9 { grid-area: i; }
